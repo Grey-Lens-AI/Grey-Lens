@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Grey Lens",
+  "version": "2.0.3",
+  "minimum_chrome_version": "116",
+  "description": "Automatically compare visible YouTube Home recommendations and observed playback, explore topic balance, and discover alternative perspectives.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "launch.js"
+  },
+  "action": {
+    "default_title": "Open Grey Lens side panel"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "icons": {
+    "16": "16.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "capture.js"
+      ]
+    }
+  ]
+}
+
+
