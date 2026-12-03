@@ -30,12 +30,14 @@ Existing tools either lecture you ("you are biased") or stop at a chart. Grey Le
 2. **It compares what YouTube recommends with what you actually watch**, so you can see whether your *feed* is narrower than your *choices*.
 3. **It shows its evidence.** Every label links back to the videos and the reasoning that produced it.
 
-## Try it in 60 seconds (no API keys needed)
+## Try it in 60 seconds
 
 1. Open `chrome://extensions` and turn on **Developer mode**
 2. Click **Load unpacked** and select this folder (the one containing `manifest.json`)
 3. Click the Grey Lens toolbar icon to open the side panel
-4. Press **Explore sample** at the bottom of the panel
+4. Get a free Gemini API key from AI Studio.
+5. Scroll down on the side panel insert the API.
+6. Press **Explore sample** at the bottom of the panel
 
 Sample mode uses clearly labelled fictional data (AI Regulation, EV Grid, Housing, Remote work) so you can explore the bubble map, timeline, topic filter, and feed-vs-history comparison immediately. Live metrics are never hard-coded.
 
